@@ -1,0 +1,193 @@
+/* Import Bootstrap */
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+/* Navbar */
+.custom-navbar {
+    background-color: #fff;
+    border-bottom: 1px solid #dee2e6;
+    /* padding-top: 1rem; */
+    padding-bottom: 1rem;
+    z-index: 1030;
+}
+
+.nav-link.active {
+    color:#11abe3 !important;
+    font-weight: bold;
+}
+
+.contact-btn.active {
+    font-weight: bold;
+}
+
+/* Logo size */
+.navbar-brand img {
+    height: 74px;
+    width: auto;
+    max-height: 100%;
+}
+
+/* Center nav links */
+.nav-middle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Nav links */
+.nav-link {
+    color: #000 !important;
+    position: relative;
+    padding-bottom: 5px;
+    font-size: 1.05rem;
+    transition: color 0.3s ease;
+}
+
+/* Underline effect */
+.nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 3px;
+    width: 0;
+    background-color: #11abe3;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+/* Contact Us button */
+.btn-outline-primary {
+    color: #11abe3 !important;
+    border-color: #11abe3 !important;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+    background-color: #11abe3 !important;
+    color: #fff !important;
+}
+
+/* Ensure active contact button is filled blue */
+.contact-btn.active {
+    background-color: #11abe3 !important;
+    color: #fff !important;
+}
+
+/* Footer Styles */
+.footer-section {
+  background: #0077ab;
+  font-family: 'Inter', sans-serif;
+  padding: 3rem 0;
+  border-top: 1px solid #11abe3;
+  color: #F1F5F9;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.footer-brand-title {
+  font-size: 1.625rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.footer-text {
+  color: #f1f1f1;
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+}
+
+.footer-heading {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.footer-links {
+  padding-left: 0;
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-link {
+  text-decoration: none;
+  color: #e2e6ea;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.footer-section iframe {
+  width: 100%;
+  height: 130px;
+  border: none;
+  border-radius: 0.5rem;
+}
+
+.logo-box {
+  background-color: #fff;
+  border-radius: 0.5rem;
+  padding: 0.4rem;
+  display: inline-block;
+}
+
+.copyright-text {
+  font-size: large;
+  color: white !important;
+}
+
+/* Responsive tweaks */
+@media screen and (max-width: 991.98px) {
+  .footer-section {
+    text-align: center;
+  }
+
+  .footer-section .row > div {
+    text-align: left;
+    margin-bottom: 1.5rem;
+  }
+
+  .footer-brand-title {
+    font-size: 1.35rem;
+  }
+
+  .footer-heading {
+    font-size: 1rem;
+  }
+
+  .footer-text,
+  .footer-link {
+    font-size: 0.95rem;
+  }
+
+  .logo-box {
+    margin: 0 auto 1rem;
+  }
+
+}
+
+/* Fix spacing between Visit Us and Contact Us on small screens */
+@media screen and (max-width: 767.98px) {
+  .custom-footer-col {
+    margin-bottom: 1rem !important;
+    padding-bottom: 0 !important;
+  }
+    .footer-section .ratio {
+    margin-bottom: -5.5rem !important;
+  }
+
+  .custom-footer-col:last-child {
+    margin-top: -0.5rem;
+  }
+}
